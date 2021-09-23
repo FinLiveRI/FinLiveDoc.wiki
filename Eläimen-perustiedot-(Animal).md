@@ -1,5 +1,3 @@
-# Eläimen perustiedot (Animal)
-
 Viitattu: POI1(2.1), SIE1(2.2), TII1(2.3), EPA1(2.4), RU03(3), LT01(6),
 KA02(7), MA01(8), RE01(10), VE01(11), SO01(12), MI01(13)
 
