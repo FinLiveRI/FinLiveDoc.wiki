@@ -12,6 +12,12 @@
   * [Lypsyjärjestelmä (milking system)][lypsyjärjestelmä]
   * [Lypsytapahtuma (milking event)][lypsytapahtuma]
   * [Kaasumittausjärjestelmän tiedot (Gas system)][kaasu]
+  * [Maitoanalyysi (milk analysis)][maito]
+  * [Rehuanalyysi (feed analysis)][rehuanalyysi]
+  * [Rehu (feed)][rehu]
+  * [Verinäytteet (blood sample)][veri]
+  * [Sontanäytteet (manure sample)][sonta]
+  * [MIR spektrit (MIR spectrum)][spektrit]
 
 [home]: https://github.com/FinLiveRI/FinLiveDoc/wiki
 [johdanto]: https://github.com/FinLiveRI/FinLiveDoc/wiki/johdanto
@@ -26,3 +32,9 @@
 [lypsyjärjestelmä]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Lypsyjärjestelmä-(Milking-system)
 [lypsytapahtuma]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Lypsytapahtuma-(Milking-event)
 [kaasu]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Kaasumittausjärjestelmän-tiedot-(Gas-system)
+[maito]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Maitoanalyysi-(Milk-analysis)
+[rehuanalyysi]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Rehuanalyysi-(Feed-analysis)
+[rehu]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Rehu-(Feed)
+[veri]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Verinäytteet-(Blood-sample)
+[sonta]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Sontanäytteet-(Manure-sample)
+[spektrit]: https://github.com/FinLiveRI/FinLiveDoc/wiki/MIR-spektrit-(MIR-spectrum)
