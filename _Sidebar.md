@@ -3,6 +3,13 @@
 * [Tietomalli][johdanto]
   * [Relaatiokaavio][relaatiokaavio]
   * [Koodistot][koodistot]
+    * [Rotu (breed)][rotu]
+    * [Navetta (barn)][navetta]
+    * [Organisaatio (organization)][organisaatio]
+    * [Laboratorio (Laboratory)][labra]
+    * [Ruokintatapahtuman tyyppi (feeding type)][ruokailu]
+    * [Siemenystapa (seeding type)][siemennystapa]
+    * [Mittaustapa (measurement type)][mittaustapa]
   * [Eläimen perustiedot (animal)][eläin]
     * [Poikiminen (calving)][poikiminen]
     * [Siemennys (inseminatio)][siemennys]
@@ -22,6 +29,13 @@
 [home]: https://github.com/FinLiveRI/FinLiveDoc/wiki
 [johdanto]: https://github.com/FinLiveRI/FinLiveDoc/wiki/johdanto
 [koodistot]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Koodistot
+[rotu]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Eläimen-perustiedot:-Rotu-(Breed)
+[navetta]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Navetta-(Barn)
+[organisaatio]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Organisaatio-(Organization)
+[labra]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Laboratorio-(Laboratory)
+[ruokailu]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Ruokintatapahtuman-tyyppi-(Feeding-type)
+[siemennystapa]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Siemennystapa-(Seeding-type)
+[mittaustapa]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Mittaustapa-(Measurement-type)
 [relaatiokaavio]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Relaatiokaavio
 [eläin]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Eläimen-perustiedot:-Rotu-(Breed)
 [poikiminen]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Poikiminen-(Calving)
