@@ -3,10 +3,10 @@
 * [Tietomalli][johdanto]
   * [Relaatiokaavio][relaatiokaavio]
   * [Koodistot][koodistot]
-  * [Eläimen perustiedot][eläin]
-    * [][poikiminen]
-    * [][siemennys]
-    * [][tiineys]
+  * [Eläimen perustiedot (animal)][eläin]
+    * [Poikiminen (calving)][poikiminen]
+    * [Siemennys (inseminatio)][siemennys]
+    * [Tiineystarkastus (pregnancy check)][tiineys]
 
   
 
@@ -15,4 +15,6 @@
 [koodistot]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Koodistot
 [relaatiokaavio]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Relaatiokaavio
 [eläin]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Eläimen-perustiedot:-Rotu-(Breed)
-[poikiminen]: [siemennys]
+[poikiminen]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Poikiminen-(Calving)
+[siemennys]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Siemennys-(Insemination)
+[tiineys]: https://github.com/FinLiveRI/FinLiveDoc/wiki/Tiineystarkastus-(Pregnancy-check)
